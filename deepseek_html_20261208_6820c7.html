@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <!-- Кодировка и адаптивность -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- SEO -->
+    <title>Название страницы</title>
+    <meta name="description" content="Краткое описание страницы">
+    <meta name="keywords" content="ключевые, слова">
+    <meta name="author" content="Автор">
+    
+    <!-- Open Graph (для соцсетей) -->
+    <meta property="og:title" content="Название страницы">
+    <meta property="og:description" content="Описание">
+    <meta property="og:image" content="путь-к-картинке.jpg">
+    <meta property="og:type" content="website">
+    
+    <!-- Favicon -->
+    <link rel="icon" href="favicon.ico" type="image/x-icon">
+    
+    <!-- Стили -->
+    <link rel="stylesheet" href="css/style.css">
+    
+    <!-- Шрифты (пример) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- ===== ШАПКА ===== -->
+    <header class="header">
+        <div class="container header__inner">
+            <a href="/" class="logo">Logo</a>
+            
+            <nav class="nav">
+                <ul class="nav__list">
+                    <li><a href="#">Главная</a></li>
+                    <li><a href="#">О нас</a></li>
+                    <li><a href="#">Услуги</a></li>
+                    <li><a href="#">Контакты</a></li>
+                </ul>
+            </nav>
+            
+            <button class="burger" aria-label="Меню"></button>
+        </div>
+    </header>
+
+    <!-- ===== ОСНОВНОЙ КОНТЕНТ ===== -->
+    <main class="main">
+
+        <!-- Hero-секция -->
+        <section class="hero">
+            <div class="container">
+                <h1 class="hero__title">Заголовок страницы</h1>
+                <p class="hero__subtitle">Подзаголовок с описанием</p>
+                <a href="#" class="btn btn--primary">Кнопка действия</a>
+            </div>
+        </section>
+
+        <!-- Секция с контентом -->
+        <section class="section">
+            <div class="container">
+                <h2 class="section__title">Заголовок секции</h2>
+                <div class="grid">
+                    <article class="card">
+                        <h3>Карточка 1</h3>
+                        <p>Описание карточки</p>
+                    </article>
+                    <article class="card">
+                        <h3>Карточка 2</h3>
+                        <p>Описание карточки</p>
+                    </article>
+                    <article class="card">
+                        <h3>Карточка 3</h3>
+                        <p>Описание карточки</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Секция с формой -->
+        <section class="section section--alt">
+            <div class="container">
+                <h2 class="section__title">Обратная связь</h2>
+                <form class="form" action="#" method="post">
+                    <input type="text" name="name" placeholder="Ваше имя" required>
+                    <input type="email" name="email" placeholder="Email" required>
+                    <textarea name="message" placeholder="Сообщение" rows="5"></textarea>
+                    <button type="submit" class="btn btn--primary">Отправить</button>
+                </form>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- ===== ПОДВАЛ ===== -->
+    <footer class="footer">
+        <div class="container footer__inner">
+            <div class="footer__col">
+                <h4>О компании</h4>
+                <p>Краткое описание</p>
+            </div>
+            <div class="footer__col">
+                <h4>Навигация</h4>
+                <ul>
+                    <li><a href="#">Главная</a></li>
+                    <li><a href="#">Услуги</a></li>
+                    <li><a href="#">Контакты</a></li>
+                </ul>
+            </div>
+            <div class="footer__col">
+                <h4>Контакты</h4>
+                <p>Email: info@example.com</p>
+                <p>Телефон: +7 (000) 000-00-00</p>
+            </div>
+        </div>
+        <div class="footer__bottom">
+            <p>&copy; 2025 Все права защищены</p>
+        </div>
+    </footer>
+
+    <!-- Скрипты -->
+    <script src="js/main.js"></script>
+</body>
+</html>
